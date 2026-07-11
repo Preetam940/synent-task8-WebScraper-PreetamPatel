@@ -8,7 +8,7 @@ This project extracts website data such as title, price, and additional content,
 ## GitHub Repository
 
 Repository Link:  
-https://github.com/Preetam940/synent-task8-WebScraper-PreetamPatel.git
+https://github.com/Preetam940/WebScraper
 
 ---
 
